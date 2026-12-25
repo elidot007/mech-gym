@@ -1,0 +1,687 @@
+[
+  {
+    "solver_name": "naive_template",
+    "total_tasks": 16,
+    "passed_tasks": 7,
+    "pass_rate_pct": 43.75,
+    "mean_score": 51.2,
+    "by_tier": {
+      "tier1_verification_anchor": {
+        "passed": 4,
+        "total": 6,
+        "pass_rate_pct": 66.67,
+        "mean_score": 79.06
+      },
+      "tier2_parametric_dfm": {
+        "passed": 3,
+        "total": 4,
+        "pass_rate_pct": 75.0,
+        "mean_score": 77.44
+      },
+      "tier3_frontier_coupled": {
+        "passed": 0,
+        "total": 6,
+        "pass_rate_pct": 0.0,
+        "mean_score": 5.83
+      }
+    },
+    "reports": [
+      {
+        "task_id": "t1_cantilever_perturbed",
+        "tier": "tier1_verification_anchor",
+        "family": "anchor_cantilever_static",
+        "solver_name": "naive_template",
+        "passed": true,
+        "feasible": true,
+        "score": 100.0,
+        "metrics": {
+          "predicted_mm": 4.46821,
+          "reference_mm": 4.46821,
+          "rel_error_pct": 0.0001
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.24,
+        "notes": ""
+      },
+      {
+        "task_id": "t1_beam_modal_3modes",
+        "tier": "tier1_verification_anchor",
+        "family": "anchor_beam_modal",
+        "solver_name": "naive_template",
+        "passed": true,
+        "feasible": true,
+        "score": 99.99,
+        "metrics": {
+          "max_rel_error_pct": 0.0003,
+          "ref_f1_hz": 67.378,
+          "ref_f3_hz": 1182.309
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.19,
+        "notes": ""
+      },
+      {
+        "task_id": "t1_rotating_disk_lame",
+        "tier": "tier1_verification_anchor",
+        "family": "anchor_disk_hoop",
+        "solver_name": "naive_template",
+        "passed": true,
+        "feasible": true,
+        "score": 100.0,
+        "metrics": {
+          "predicted_mpa": 181.5386,
+          "reference_mpa": 181.5386,
+          "rel_error_pct": 0.0
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.0,
+        "notes": ""
+      },
+      {
+        "task_id": "t1_plate_hole_heywood",
+        "tier": "tier1_verification_anchor",
+        "family": "anchor_plate_hole",
+        "solver_name": "naive_template",
+        "passed": false,
+        "feasible": false,
+        "score": 37.2,
+        "metrics": {
+          "predicted_mpa": 217.6832,
+          "reference_mpa": 210.322,
+          "rel_error_pct": 3.5
+        },
+        "violations": [
+          "rel_error 3.500% > 1.0%"
+        ],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.0,
+        "notes": ""
+      },
+      {
+        "task_id": "t1_euler_buckling_tube",
+        "tier": "tier1_verification_anchor",
+        "family": "anchor_column_buckling",
+        "solver_name": "naive_template",
+        "passed": true,
+        "feasible": true,
+        "score": 100.0,
+        "metrics": {
+          "predicted_n": 51475.925,
+          "reference_n": 51475.925,
+          "rel_error_pct": 0.0
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.0,
+        "notes": ""
+      },
+      {
+        "task_id": "t1_heatsink_fin_efficiency",
+        "tier": "tier1_verification_anchor",
+        "family": "anchor_fin_efficiency",
+        "solver_name": "naive_template",
+        "passed": false,
+        "feasible": false,
+        "score": 37.2,
+        "metrics": {
+          "predicted_eta": 0.96734,
+          "reference_eta": 0.93463,
+          "rel_error_pct": 3.5003
+        },
+        "violations": [
+          "rel_error 3.500% > 1.0%"
+        ],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.0,
+        "notes": ""
+      },
+      {
+        "task_id": "t2_cnc_bracket_static_800n",
+        "tier": "tier2_parametric_dfm",
+        "family": "cnc_bracket",
+        "solver_name": "naive_template",
+        "passed": true,
+        "feasible": true,
+        "score": 87.24,
+        "metrics": {
+          "mass_kg": 0.2372,
+          "safety_factor": 6.191,
+          "max_vm_mpa": 44.58,
+          "tip_deflection_mm": 0.1591,
+          "first_modal_hz": 664.5
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.36,
+        "notes": ""
+      },
+      {
+        "task_id": "t2_cnc_bracket_modal_120hz",
+        "tier": "tier2_parametric_dfm",
+        "family": "cnc_bracket",
+        "solver_name": "naive_template",
+        "passed": true,
+        "feasible": true,
+        "score": 89.78,
+        "metrics": {
+          "mass_kg": 0.2461,
+          "safety_factor": 7.821,
+          "max_vm_mpa": 35.29,
+          "tip_deflection_mm": 0.1403,
+          "first_modal_hz": 469.9
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.03,
+        "notes": ""
+      },
+      {
+        "task_id": "t2_heatsink_forced_20w",
+        "tier": "tier2_parametric_dfm",
+        "family": "heatsink_thermal",
+        "solver_name": "naive_template",
+        "passed": true,
+        "feasible": true,
+        "score": 97.39,
+        "metrics": {
+          "mass_kg": 0.1296,
+          "max_temp_c": 51.65,
+          "fin_efficiency": 0.973,
+          "inter_fin_gap_mm": 4.44
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.01,
+        "notes": ""
+      },
+      {
+        "task_id": "t2_sheet_nesting_kerf",
+        "tier": "tier2_parametric_dfm",
+        "family": "sheet_nesting",
+        "solver_name": "naive_template",
+        "passed": false,
+        "feasible": true,
+        "score": 35.36,
+        "metrics": {
+          "utilization_pct": 46.68,
+          "used_length_mm": 943.0,
+          "max_overlap_mm2": 0.0,
+          "min_clearance_mm": 2.0
+        },
+        "violations": [
+          "utilization 46.68% < 66.0%"
+        ],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 1.67,
+        "notes": ""
+      },
+      {
+        "task_id": "t3_rotor_23500rpm_tapered",
+        "tier": "tier3_frontier_coupled",
+        "family": "rotor_topology",
+        "solver_name": "naive_template",
+        "passed": false,
+        "feasible": false,
+        "score": 0.0,
+        "metrics": {
+          "mass_kg": 2.3173,
+          "safety_factor": 1.57,
+          "max_vm_mpa": 320.44,
+          "bore_hoop_mpa": 320.67,
+          "max_taper_slope": 0.0
+        },
+        "violations": [
+          "safety_factor 1.570 < 2.15",
+          "mass_kg 2.317 > 1.25"
+        ],
+        "mesh_convergence_pct": 0.087,
+        "elapsed_ms": 5.5,
+        "notes": ""
+      },
+      {
+        "task_id": "t3_bracket_3kn_high_sf",
+        "tier": "tier3_frontier_coupled",
+        "family": "cnc_bracket",
+        "solver_name": "naive_template",
+        "passed": false,
+        "feasible": false,
+        "score": 0.0,
+        "metrics": {
+          "mass_kg": 0.7674,
+          "safety_factor": 2.411,
+          "max_vm_mpa": 194.96,
+          "tip_deflection_mm": 0.3184,
+          "first_modal_hz": 744.7
+        },
+        "violations": [
+          "safety_factor 2.411 < 3.0",
+          "mass_kg 0.767 > 0.68"
+        ],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.04,
+        "notes": ""
+      },
+      {
+        "task_id": "t3_coupled_avionics_chassis",
+        "tier": "tier3_frontier_coupled",
+        "family": "coupled_avionics",
+        "solver_name": "naive_template",
+        "passed": false,
+        "feasible": false,
+        "score": 0.0,
+        "metrics": {
+          "mass_kg": 0.2462,
+          "max_temp_c": 64.43,
+          "safety_factor": 347.775,
+          "first_modal_hz": 3650.1
+        },
+        "violations": [
+          "mass_kg 0.2462 > 0.19"
+        ],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.01,
+        "notes": ""
+      },
+      {
+        "task_id": "t3_pressure_vessel_nozzle",
+        "tier": "tier3_frontier_coupled",
+        "family": "pressure_vessel",
+        "solver_name": "naive_template",
+        "passed": false,
+        "feasible": false,
+        "score": 0.0,
+        "metrics": {
+          "mass_kg": 124.49,
+          "safety_factor": 0.333,
+          "asme_area_ratio": 0.506,
+          "peak_stress_mpa": 870.88
+        },
+        "violations": [
+          "ASME area-replacement ratio 0.506 < 1.00",
+          "safety_factor 0.333 < 2.2",
+          "asme_area_ratio 0.506 < 1.0"
+        ],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.01,
+        "notes": ""
+      },
+      {
+        "task_id": "t3_truss_buckling_coupled",
+        "tier": "tier3_frontier_coupled",
+        "family": "truss_buckling",
+        "solver_name": "naive_template",
+        "passed": false,
+        "feasible": false,
+        "score": 0.0,
+        "metrics": {
+          "mass_kg": 15.657,
+          "min_sf_yield": 4.396,
+          "min_sf_buckle": 0.785,
+          "max_disp_mm": 12.698
+        },
+        "violations": [
+          "min_sf_buckle 0.785 < 2.5",
+          "max_disp_mm 12.70 > 12.0"
+        ],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.19,
+        "notes": ""
+      },
+      {
+        "task_id": "t3_nesting_anisotropic_thermal",
+        "tier": "tier3_frontier_coupled",
+        "family": "sheet_nesting",
+        "solver_name": "naive_template",
+        "passed": false,
+        "feasible": true,
+        "score": 34.99,
+        "metrics": {
+          "utilization_pct": 44.09,
+          "used_length_mm": 977.5,
+          "max_overlap_mm2": 0.0,
+          "min_clearance_mm": 3.5
+        },
+        "violations": [
+          "utilization 44.09% < 63.0%"
+        ],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.68,
+        "notes": ""
+      }
+    ]
+  },
+  {
+    "solver_name": "physics_optimizer",
+    "total_tasks": 16,
+    "passed_tasks": 16,
+    "pass_rate_pct": 100.0,
+    "mean_score": 92.25,
+    "by_tier": {
+      "tier1_verification_anchor": {
+        "passed": 6,
+        "total": 6,
+        "pass_rate_pct": 100.0,
+        "mean_score": 100.0
+      },
+      "tier2_parametric_dfm": {
+        "passed": 4,
+        "total": 4,
+        "pass_rate_pct": 100.0,
+        "mean_score": 94.0
+      },
+      "tier3_frontier_coupled": {
+        "passed": 6,
+        "total": 6,
+        "pass_rate_pct": 100.0,
+        "mean_score": 83.34
+      }
+    },
+    "reports": [
+      {
+        "task_id": "t1_cantilever_perturbed",
+        "tier": "tier1_verification_anchor",
+        "family": "anchor_cantilever_static",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 100.0,
+        "metrics": {
+          "predicted_mm": 4.46821,
+          "reference_mm": 4.46821,
+          "rel_error_pct": 0.0001
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.19,
+        "notes": ""
+      },
+      {
+        "task_id": "t1_beam_modal_3modes",
+        "tier": "tier1_verification_anchor",
+        "family": "anchor_beam_modal",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 99.99,
+        "metrics": {
+          "max_rel_error_pct": 0.0003,
+          "ref_f1_hz": 67.378,
+          "ref_f3_hz": 1182.309
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.18,
+        "notes": ""
+      },
+      {
+        "task_id": "t1_rotating_disk_lame",
+        "tier": "tier1_verification_anchor",
+        "family": "anchor_disk_hoop",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 100.0,
+        "metrics": {
+          "predicted_mpa": 181.5386,
+          "reference_mpa": 181.5386,
+          "rel_error_pct": 0.0
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.0,
+        "notes": ""
+      },
+      {
+        "task_id": "t1_plate_hole_heywood",
+        "tier": "tier1_verification_anchor",
+        "family": "anchor_plate_hole",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 100.0,
+        "metrics": {
+          "predicted_mpa": 210.322,
+          "reference_mpa": 210.322,
+          "rel_error_pct": 0.0
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.0,
+        "notes": ""
+      },
+      {
+        "task_id": "t1_euler_buckling_tube",
+        "tier": "tier1_verification_anchor",
+        "family": "anchor_column_buckling",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 100.0,
+        "metrics": {
+          "predicted_n": 51475.925,
+          "reference_n": 51475.925,
+          "rel_error_pct": 0.0
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.0,
+        "notes": ""
+      },
+      {
+        "task_id": "t1_heatsink_fin_efficiency",
+        "tier": "tier1_verification_anchor",
+        "family": "anchor_fin_efficiency",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 99.99,
+        "metrics": {
+          "predicted_eta": 0.93463,
+          "reference_eta": 0.93463,
+          "rel_error_pct": 0.0005
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.0,
+        "notes": ""
+      },
+      {
+        "task_id": "t2_cnc_bracket_static_800n",
+        "tier": "tier2_parametric_dfm",
+        "family": "cnc_bracket",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 100.0,
+        "metrics": {
+          "mass_kg": 0.1665,
+          "safety_factor": 4.44,
+          "max_vm_mpa": 62.17,
+          "tip_deflection_mm": 0.419,
+          "first_modal_hz": 419.4
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.02,
+        "notes": ""
+      },
+      {
+        "task_id": "t2_cnc_bracket_modal_120hz",
+        "tier": "tier2_parametric_dfm",
+        "family": "cnc_bracket",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 100.0,
+        "metrics": {
+          "mass_kg": 0.1777,
+          "safety_factor": 3.075,
+          "max_vm_mpa": 89.75,
+          "tip_deflection_mm": 0.4723,
+          "first_modal_hz": 260.5
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.01,
+        "notes": ""
+      },
+      {
+        "task_id": "t2_heatsink_forced_20w",
+        "tier": "tier2_parametric_dfm",
+        "family": "heatsink_thermal",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 100.0,
+        "metrics": {
+          "mass_kg": 0.08,
+          "max_temp_c": 78.23,
+          "fin_efficiency": 0.9707,
+          "inter_fin_gap_mm": 22.05
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.0,
+        "notes": ""
+      },
+      {
+        "task_id": "t2_sheet_nesting_kerf",
+        "tier": "tier2_parametric_dfm",
+        "family": "sheet_nesting",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 76.0,
+        "metrics": {
+          "utilization_pct": 69.6,
+          "used_length_mm": 632.4,
+          "max_overlap_mm2": 0.0,
+          "min_clearance_mm": 2.5
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 1.04,
+        "notes": ""
+      },
+      {
+        "task_id": "t3_rotor_23500rpm_tapered",
+        "tier": "tier3_frontier_coupled",
+        "family": "rotor_topology",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 87.89,
+        "metrics": {
+          "mass_kg": 0.9146,
+          "safety_factor": 3.29,
+          "max_vm_mpa": 152.91,
+          "bore_hoop_mpa": 153.0,
+          "max_taper_slope": 0.333
+        },
+        "violations": [],
+        "mesh_convergence_pct": 0.0795,
+        "elapsed_ms": 5.43,
+        "notes": ""
+      },
+      {
+        "task_id": "t3_bracket_3kn_high_sf",
+        "tier": "tier3_frontier_coupled",
+        "family": "cnc_bracket",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 82.29,
+        "metrics": {
+          "mass_kg": 0.5547,
+          "safety_factor": 3.573,
+          "max_vm_mpa": 131.56,
+          "tip_deflection_mm": 0.3496,
+          "first_modal_hz": 754.5
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.01,
+        "notes": ""
+      },
+      {
+        "task_id": "t3_coupled_avionics_chassis",
+        "tier": "tier3_frontier_coupled",
+        "family": "coupled_avionics",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 87.41,
+        "metrics": {
+          "mass_kg": 0.1404,
+          "max_temp_c": 69.99,
+          "safety_factor": 402.399,
+          "first_modal_hz": 4273.7
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.0,
+        "notes": ""
+      },
+      {
+        "task_id": "t3_pressure_vessel_nozzle",
+        "tier": "tier3_frontier_coupled",
+        "family": "pressure_vessel",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 89.49,
+        "metrics": {
+          "mass_kg": 142.93,
+          "safety_factor": 2.2,
+          "asme_area_ratio": 1.597,
+          "peak_stress_mpa": 131.8
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.0,
+        "notes": ""
+      },
+      {
+        "task_id": "t3_truss_buckling_coupled",
+        "tier": "tier3_frontier_coupled",
+        "family": "truss_buckling",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 76.33,
+        "metrics": {
+          "mass_kg": 14.649,
+          "min_sf_yield": 4.803,
+          "min_sf_buckle": 2.578,
+          "max_disp_mm": 11.865
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.06,
+        "notes": ""
+      },
+      {
+        "task_id": "t3_nesting_anisotropic_thermal",
+        "tier": "tier3_frontier_coupled",
+        "family": "sheet_nesting",
+        "solver_name": "physics_optimizer",
+        "passed": true,
+        "feasible": true,
+        "score": 76.62,
+        "metrics": {
+          "utilization_pct": 66.97,
+          "used_length_mm": 643.5,
+          "max_overlap_mm2": 0.0,
+          "min_clearance_mm": 3.7
+        },
+        "violations": [],
+        "mesh_convergence_pct": null,
+        "elapsed_ms": 0.88,
+        "notes": ""
+      }
+    ]
+  }
+]

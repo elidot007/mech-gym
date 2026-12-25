@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mech-gym"
+version = "0.1.0"
+description = "Verifiable Physical Engineering Benchmark for Coupled CAD, Multi-Mesh FEA, Manufacturability (DFM), and Sheet-Metal Nesting"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Eli Yan", email = "eli@elidot.com" },
+]
+keywords = ["physical-engineering", "fea", "cad", "dfm", "benchmark", "ai-agents", "mechanics", "nesting"]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "shapely>=2.0",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+mech-gym = "mech_gym.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mech_gym"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
